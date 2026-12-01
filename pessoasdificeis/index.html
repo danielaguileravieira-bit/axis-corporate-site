@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pessoas Difíceis no Trabalho</title>
+<meta name="description" content="Apostila Digital AXIS: estratégias práticas para conversas difíceis, limites e relações profissionais. R$ 29,90 com acesso imediato.">
+<!-- Pixel AXIS CO. (1770557674051218): só dispara quando a página estiver hospedada no seu site ou na Hotmart. -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1770557674051218');fbq('track','PageView');fbq('track','ViewContent',{content_name:'Apostila Pessoas Dificeis',value:29.90,currency:'BRL'});
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&display=swap">
+<style>
+/* VOICE: direta, objetiva, de quem já viveu o problema; sem tom de coach.
+   IDEA: a própria apostila na mesa, como um material de trabalho, não uma promessa.
+   PICTURE: a capa da apostila desenhada em CSS, com marca AXIS e o selo de preço.
+   COLOUR and TYPE: azul profundo AXIS, grafite, branco, dourado só no preço e no botão; Schibsted Grotesk.
+   LAYOUT: coluna única no celular; capa ao lado do texto no computador; blocos curtos até a oferta. */
+:root{color-scheme:light dark;
+--navy:#0B1F3B;--graf:#1A1D23;--gold:#D4AF37;
+--bg:light-dark(#ffffff,#0d1117);--soft:light-dark(#f2f4f7,#141a24);
+--ink:light-dark(#1A1D23,#eef1f5);--mute:light-dark(#4a5260,#a9b1bd);--line:light-dark(#dde1e7,#273041)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.band{padding:clamp(36px,6vw,80px) max(5vw,18px)}
+.wrap{max-width:1080px;margin:0 auto}
+h1,h2,h3{font-weight:800;line-height:1.1;text-wrap:balance;margin:0}
+h1{font-size:clamp(30px,4.6vw,48px)}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:18px}
+h3{font-size:19px;margin-bottom:6px}
+p{margin:0 0 14px}
+a{color:inherit}
+
+/* topo */
+.hero{background:var(--navy);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,64px);align-items:center}
+.brand{font-weight:800;letter-spacing:.02em;font-size:15px;margin-bottom:22px;opacity:.85}
+.hero h1{color:#fff}
+.lede{font-size:clamp(17px,1.9vw,19px);color:#d6dce6;margin:18px 0 26px;max-width:36em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:14px 26px;border-radius:8px;background:var(--gold);color:var(--graf);font-weight:800;font-size:17px;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 8px 22px rgba(212,175,55,.35)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.trust{font-size:14px;color:#b9c2cf;margin-top:12px}
+
+/* capa desenhada */
+.cover{position:relative;aspect-ratio:3/4;max-width:360px;justify-self:center;width:100%;
+background:linear-gradient(160deg,#16325c 0%,#0B1F3B 55%,#081629 100%);border-radius:6px 14px 14px 6px;
+box-shadow:-10px 0 0 #07152a inset, 0 30px 60px rgba(0,0,0,.45), 0 2px 0 rgba(255,255,255,.08) inset;
+padding:12% 11% 10% 16%;display:flex;flex-direction:column;color:#fff;transform:rotate(-2.5deg)}
+.cover::after{content:"";position:absolute;left:5%;top:0;bottom:0;width:2px;background:rgba(255,255,255,.12)}
+.cover .tag{font-size:12px;font-weight:700;color:var(--gold);letter-spacing:.04em}
+.cover .t{font-size:clamp(24px,3vw,32px);font-weight:800;line-height:1.05;margin:14px 0 12px}
+.cover .s{font-size:13px;color:#c3ccd8;line-height:1.45}
+.cover .rule{height:2px;width:44px;background:var(--gold);margin:18px 0}
+.cover .ax{margin-top:auto;font-weight:800;font-size:20px;letter-spacing:.12em}
+.cover .ax small{display:block;font-size:10px;letter-spacing:.06em;font-weight:500;color:#a9b4c3}
+.seal{position:absolute;right:-18px;bottom:16%;background:var(--gold);color:var(--graf);border-radius:50%;width:112px;height:112px;display:grid;place-content:center;text-align:center;font-weight:800;line-height:1.05;transform:rotate(8deg);box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.seal small{font-size:11px;font-weight:700}
+.seal b{font-size:21px;white-space:nowrap}
+
+/* cenas */
+.scenes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;margin-top:8px}
+.scene{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:16px 18px;font-weight:500}
+.punch{margin-top:28px;font-size:clamp(19px,2.2vw,22px);font-weight:700;max-width:34em}
+
+/* dois lados */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.pillars{display:grid;gap:14px;margin-top:6px}
+.pillar{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start;padding:18px 0;border-top:1px solid var(--line)}
+.pillar:first-child{border-top:0}
+.pillar svg{width:44px;height:44px}
+.pillar p{color:var(--mute);margin:0}
+
+.dark{background:var(--graf);color:#eef1f5}
+.dark .mute{color:#a9b1bd}
+.who ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.who li{padding-left:28px;position:relative}
+.who li::before{content:"";position:absolute;left:0;top:.55em;width:14px;height:8px;border-left:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(-45deg)}
+.who.not li::before{width:14px;height:2px;border:0;background:#8a93a2;transform:none;top:.75em}
+
+/* oferta */
+.offer{background:var(--navy);color:#fff;text-align:center}
+.box{max-width:560px;margin:0 auto;background:#0f2748;border:1px solid #23406b;border-radius:14px;padding:clamp(24px,4vw,40px)}
+.box h2{color:#fff}
+.was{font-size:19px;color:#c3ccd8;margin-top:14px;white-space:nowrap}
+.was s,.seal s{text-decoration-thickness:2px}
+.seal s{white-space:nowrap}
+.price{font-size:clamp(44px,7vw,60px);font-weight:800;color:var(--gold);line-height:1;margin:10px 0 6px;white-space:nowrap}
+.price small{font-size:18px;font-weight:700;color:#d6dce6;margin-right:6px}
+.inc{list-style:none;padding:0;margin:20px 0 24px;text-align:left;display:grid;gap:8px;color:#d6dce6}
+.inc li{padding-left:24px;position:relative}
+.inc li::before{content:"";position:absolute;left:2px;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.box .btn{width:100%}
+.guar{display:flex;gap:14px;align-items:center;text-align:left;margin-top:22px;padding-top:20px;border-top:1px solid #23406b;font-size:15px;color:#c3ccd8}
+.guar svg{flex:none;width:46px;height:46px}
+
+/* faq */
+details{border-top:1px solid var(--line);padding:16px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:28px}
+summary::after{content:"+";font-weight:500;font-size:22px;line-height:1;color:var(--mute)}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);margin:10px 0 0}
+
+footer{background:var(--graf);color:#a9b1bd;font-size:14px;text-align:center;padding:32px 18px}
+footer b{color:#fff;letter-spacing:.08em}
+.sticky{display:none}
+
+@media(max-width:760px){
+ .hero .wrap,.split{grid-template-columns:minmax(0,1fr)}
+ .cover{max-width:250px;order:-1;margin-bottom:6px}
+ .seal{width:96px;height:96px;right:-12px}.seal b{font-size:18px}.seal small{font-size:10px}
+ .btn{width:100%}
+ .sticky{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(11,31,59,.96);z-index:5;transform:translateY(110%);transition:transform .25s}
+ .sticky.on{transform:none}
+ footer{padding-bottom:96px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.cover{transform:none}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap">
+  <div>
+   <div class="brand">AXIS · Apostila Digital</div>
+   <h1>Tem gente que torna o trabalho mais difícil do que o próprio trabalho.</h1>
+   <p class="lede">Você não escolhe com quem trabalha. Mas escolhe como conduz a conversa, onde coloca o limite e o que deixa passar. Esta apostila mostra como fazer isso com método, sem comprar briga e sem engolir tudo calado.</p>
+   <a class="btn buy" href="https://pay.hotmart.com/J108633222F?checkoutMode=10&amp;src=paginavendas">Quero a apostila por R$&nbsp;29,90</a>
+   <p class="trust">Acesso imediato · Pix, cartão ou boleto · Pagamento seguro pela Hotmart</p>
+  </div>
+  <div class="cover" role="img" aria-label="Capa da Apostila Digital Como Lidar com Pessoas Difíceis no Trabalho">
+   <span class="tag">APOSTILA DIGITAL</span>
+   <span class="t">Como Lidar com Pessoas Difíceis no Trabalho</span>
+   <span class="s">Estratégias para conversas, limites e relações profissionais</span>
+   <span class="rule"></span>
+   <span class="ax">AXIS<small>Gestão Empresarial</small></span>
+   <div class="seal"><small>de <s>R$ 49,90</s></small><small>por</small><b>R$ 29,90</b></div>
+  </div>
+ </div>
+</header>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Alguma dessas cenas é a sua semana?</h2>
+  <div class="scenes">
+   <div class="scene">O colega que interrompe, discorda de tudo e ainda fica com o crédito.</div>
+   <div class="scene">O chefe que muda a regra no meio do caminho e cobra como se fosse culpa sua.</div>
+   <div class="scene">A pessoa da equipe que responde com ironia, silêncio ou cara feia.</div>
+   <div class="scene">O cliente interno que transforma qualquer pedido simples em discussão.</div>
+   <div class="scene">A reunião que termina pior do que começou, e ninguém fala nada.</div>
+   <div class="scene">Aquela conversa que você está adiando há semanas.</div>
+  </div>
+  <p class="punch">Fugir da conversa difícil é a saída mais cara. O problema cresce, o desgaste vira rotina e quem paga a conta é a sua imagem profissional.</p>
+ </div>
+</section>
+
+<section class="band" style="background:var(--soft)">
+ <div class="wrap split">
+  <div>
+   <h2>O que você encontra na apostila</h2>
+   <p style="color:var(--mute)">Material direto, para ler em pouco tempo e aplicar na próxima situação. Sem teoria de prateleira e sem frase motivacional.</p>
+  </div>
+  <div class="pillars">
+   <div class="pillar">
+    <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="2" y="6" width="26" height="18" rx="5" fill="#0B1F3B"/><path d="M8 24l-3 7 9-7z" fill="#0B1F3B"/><rect x="16" y="16" width="26" height="18" rx="5" fill="#D4AF37"/><path d="M36 34l3 7-9-7z" fill="#D4AF37"/></svg>
+    <div><h3>Conversas difíceis</h3><p>Como preparar e conduzir a conversa que você vem evitando, sem que ela vire discussão.</p></div>
+   </div>
+   <div class="pillar">
+    <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="4" y="20" width="36" height="4" rx="2" fill="#0B1F3B"/><rect x="20" y="6" width="4" height="32" rx="2" fill="#D4AF37"/><circle cx="10" cy="14" r="4" fill="#0B1F3B"/><circle cx="34" cy="30" r="4" fill="#0B1F3B"/></svg>
+    <div><h3>Limites</h3><p>Como dizer não e marcar posição de forma firme, sem parecer agressivo e sem se queimar.</p></div>
+   </div>
+   <div class="pillar">
+    <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="15" cy="22" r="11" fill="none" stroke="#0B1F3B" stroke-width="4"/><circle cx="29" cy="22" r="11" fill="none" stroke="#D4AF37" stroke-width="4"/></svg>
+    <div><h3>Relações profissionais</h3><p>Como manter a convivência e a produtividade depois do conflito, com quem você vai continuar trabalhando.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band dark">
+ <div class="wrap split">
+  <div class="who">
+   <h2 style="color:#fff">Para quem é</h2>
+   <ul>
+    <li>Quem trabalha em equipe e perde energia com conflitos que não são seus.</li>
+    <li>O Gestor que precisa resolver atrito no time sem virar o vilão.</li>
+    <li>Quem acabou de assumir uma equipe e herdou relações complicadas.</li>
+    <li>Quem quer ser respeitado no trabalho sem precisar levantar a voz.</li>
+   </ul>
+  </div>
+  <div class="who not">
+   <h2 style="color:#fff">Para quem não é</h2>
+   <ul>
+    <li class="mute">Quem procura frase de efeito para postar.</li>
+    <li class="mute">Quem quer mudar o outro sem mudar a própria forma de agir.</li>
+    <li class="mute">Quem não pretende ter nenhuma conversa difícil.</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap split">
+  <div>
+   <h2>Quem está por trás</h2>
+  </div>
+  <div>
+   <p>A AXIS Gestão Empresarial é uma consultoria em Gestão de Pessoas e Relações de Trabalho, de Campinas (SP). O dia a dia da consultoria é exatamente este: conflito entre pessoas que precisam continuar trabalhando juntas.</p>
+   <p>A apostila reúne o que funciona na prática, em linguagem simples, para quem não tem tempo de ler um livro inteiro sobre o assunto.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band offer" id="oferta">
+ <div class="box">
+  <h2>Como Lidar com Pessoas Difíceis no Trabalho</h2>
+  <p style="color:#c3ccd8;margin:0">Apostila Digital · AXIS</p>
+  <div class="was">de <s>R$ 49,90</s> por</div>
+  <div class="price"><small>R$</small>29,90</div>
+  <ul class="inc">
+   <li>Estratégias para conversas, limites e relações profissionais</li>
+   <li>Acesso imediato, enviado pela plataforma após o pagamento</li>
+   <li>Leia no celular ou no computador, quando quiser</li>
+  </ul>
+  <a class="btn buy" href="https://pay.hotmart.com/J108633222F?checkoutMode=10&amp;src=paginavendas">Quero a apostila por R$&nbsp;29,90</a>
+  <div class="guar">
+   <svg viewBox="0 0 46 46" aria-hidden="true"><path d="M23 3l17 6v12c0 11-7.5 18.5-17 22C13.5 39.5 6 32 6 21V9z" fill="#D4AF37"/><path d="M15 23l6 6 11-12" fill="none" stroke="#0B1F3B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   <span><b style="color:#fff">Garantia de 7 dias.</b> Se não fizer sentido para você, peça o reembolso pela Hotmart dentro do prazo.</span>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap" style="max-width:760px">
+  <h2>Dúvidas frequentes</h2>
+  <details><summary>Como recebo a apostila?</summary><p>Logo após a confirmação do pagamento, a Hotmart envia o acesso para o e-mail informado na compra.</p></details>
+  <details><summary>É um curso em vídeo?</summary><p>Não. É uma Apostila Digital, para ler e consultar sempre que precisar.</p></details>
+  <details><summary>Quais formas de pagamento?</summary><p>Pix, cartão de crédito, boleto e PayPal, todos pelo checkout seguro da Hotmart.</p></details>
+  <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. É só pedir o reembolso pela própria Hotmart.</p></details>
+  <details><summary>Serve para quem é Gestor?</summary><p>Sim. As mesmas estratégias valem para resolver atrito dentro da equipe, com colegas e com a liderança acima de você.</p></details>
+ </div>
+</section>
+
+<footer>
+ <b>AXIS</b> · Gestão Empresarial<br>
+ Consultoria em Gestão de Pessoas e Relações de Trabalho · Campinas – SP<br>
+ comercial@axiscorporate.com.br
+</footer>
+
+<div class="sticky" id="sticky"><a class="btn buy" href="https://pay.hotmart.com/J108633222F?checkoutMode=10&amp;src=paginavendas">Quero a apostila · R$&nbsp;29,90</a></div>
+
+<script>
+{
+ const hero=document.querySelector('.hero'),offer=document.getElementById('oferta'),st=document.getElementById('sticky');
+ let heroOut=false,offerIn=false;
+ const upd=()=>st.classList.toggle('on',heroOut&&!offerIn);
+ const io=new IntersectionObserver(es=>{for(const e of es){if(e.target===hero)heroOut=!e.isIntersecting;else offerIn=e.isIntersecting}upd()},{threshold:0});
+ io.observe(hero);io.observe(offer);
+}
+</script>
+</body>
+</html>
+
