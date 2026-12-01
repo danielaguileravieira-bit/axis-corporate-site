@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Arte de Conversar e Negociar</title>
+<meta name="description" content="Apostila Digital AXIS: como conduzir conversas, defender seus interesses e chegar a bons acordos no trabalho. R$ 27,90 com acesso imediato.">
+<!-- Pixel AXIS CO. (1770557674051218): só dispara quando a página estiver hospedada no seu site ou na Hotmart. -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1770557674051218');fbq('track','PageView');fbq('track','ViewContent',{content_name:'Apostila Arte de Conversar e Negociar',value:27.90,currency:'BRL'});
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&display=swap">
+<style>
+/* VOICE: direta, de quem negocia no dia a dia; sem tom de vendedor.
+   IDEA: um roteiro de negociação, do preparo ao acordo fechado.
+   PICTURE: a capa da apostila desenhada em CSS e um roteiro de 4 etapas.
+   COLOUR and TYPE: azul profundo AXIS, grafite, branco, dourado só no preço, botão e marcos; Schibsted Grotesk.
+   LAYOUT: coluna única no celular; capa ao lado do texto no computador; blocos curtos até a oferta. */
+:root{color-scheme:light dark;
+--navy:#0B1F3B;--graf:#1A1D23;--gold:#D4AF37;
+--bg:light-dark(#ffffff,#0d1117);--soft:light-dark(#f2f4f7,#141a24);
+--ink:light-dark(#1A1D23,#eef1f5);--mute:light-dark(#4a5260,#a9b1bd);--line:light-dark(#dde1e7,#273041)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.band{padding:clamp(36px,6vw,80px) max(5vw,18px)}
+.wrap{max-width:1080px;margin:0 auto}
+h1,h2,h3{font-weight:800;line-height:1.1;text-wrap:balance;margin:0}
+h1{font-size:clamp(30px,4.6vw,48px)}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:18px}
+h3{font-size:19px;margin-bottom:6px}
+p{margin:0 0 14px}
+a{color:inherit}
+
+.hero{background:var(--navy);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,64px);align-items:center}
+.brand{font-weight:800;letter-spacing:.02em;font-size:15px;margin-bottom:22px;opacity:.85}
+.hero h1{color:#fff}
+.lede{font-size:clamp(17px,1.9vw,19px);color:#d6dce6;margin:18px 0 26px;max-width:36em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:14px 26px;border-radius:8px;background:var(--gold);color:var(--graf);font-weight:800;font-size:17px;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 8px 22px rgba(212,175,55,.35)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.trust{font-size:14px;color:#b9c2cf;margin-top:12px}
+
+.cover{position:relative;aspect-ratio:3/4;max-width:360px;justify-self:center;width:100%;
+background:linear-gradient(160deg,#16325c 0%,#0B1F3B 55%,#081629 100%);border-radius:6px 14px 14px 6px;
+box-shadow:-10px 0 0 #07152a inset,0 30px 60px rgba(0,0,0,.45),0 2px 0 rgba(255,255,255,.08) inset;
+padding:12% 11% 10% 16%;display:flex;flex-direction:column;color:#fff;transform:rotate(-2.5deg)}
+.cover::after{content:"";position:absolute;left:5%;top:0;bottom:0;width:2px;background:rgba(255,255,255,.12)}
+.cover .tag{font-size:12px;font-weight:700;color:var(--gold);letter-spacing:.04em}
+.cover .t{font-size:clamp(25px,3vw,33px);font-weight:800;line-height:1.02;margin:14px 0 12px}
+.cover .s{font-size:13px;color:#c3ccd8;line-height:1.45}
+.cover .rule{height:2px;width:44px;background:var(--gold);margin:18px 0}
+.cover .ax{margin-top:auto;font-weight:800;font-size:20px;letter-spacing:.12em}
+.cover .ax small{display:block;font-size:10px;letter-spacing:.06em;font-weight:500;color:#a9b4c3}
+.seal{position:absolute;right:-18px;bottom:16%;background:var(--gold);color:var(--graf);border-radius:50%;width:100px;height:100px;display:grid;place-content:center;text-align:center;font-weight:800;line-height:1.05;transform:rotate(8deg);box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.seal small{font-size:11px;font-weight:700}
+.seal b{font-size:21px;white-space:nowrap}
+
+.scenes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;margin-top:8px}
+.scene{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:16px 18px;font-weight:500}
+.punch{margin-top:28px;font-size:clamp(19px,2.2vw,22px);font-weight:700;max-width:34em}
+
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.learn{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 28px}
+.learn li{padding:12px 0 12px 30px;border-top:1px solid var(--line);position:relative}
+.learn li::before{content:"";position:absolute;left:2px;top:1.15em;width:14px;height:8px;border-left:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(-45deg)}
+
+/* linha do tempo 30/60/90 */
+.plan{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:26px;position:relative}
+.plan::before{content:"";position:absolute;left:0;right:0;top:27px;height:3px;background:linear-gradient(90deg,var(--gold),#8fa3c2)}
+.step{position:relative;padding:0 18px 0 0}
+.dot{width:56px;height:56px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-content:center;font-weight:800;font-size:20px;border:3px solid var(--gold);position:relative;margin-bottom:16px}
+.step h3{font-size:18px}
+.step p{color:var(--mute);margin:0;font-size:16px}
+
+.dark{background:var(--graf);color:#eef1f5}
+.dark .mute{color:#a9b1bd}
+.who ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.who li{padding-left:28px;position:relative}
+.who li::before{content:"";position:absolute;left:0;top:.55em;width:14px;height:8px;border-left:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(-45deg)}
+.who.not li::before{width:14px;height:2px;border:0;background:#8a93a2;transform:none;top:.75em}
+
+.inside{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px}
+.card b{display:block;font-size:26px;color:var(--navy);line-height:1.1;margin-bottom:4px}
+:root[data-theme=dark] .card b{color:var(--gold)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .card b{color:var(--gold)}}
+.card span{color:var(--mute);font-size:15px}
+
+.offer{background:var(--navy);color:#fff;text-align:center}
+.box{max-width:560px;margin:0 auto;background:#0f2748;border:1px solid #23406b;border-radius:14px;padding:clamp(24px,4vw,40px)}
+.box h2{color:#fff}
+.price{font-size:clamp(44px,7vw,60px);font-weight:800;color:var(--gold);line-height:1;margin:16px 0 6px;white-space:nowrap}
+.price small{font-size:18px;font-weight:700;color:#d6dce6;margin-right:6px}
+.inc{list-style:none;padding:0;margin:20px 0 24px;text-align:left;display:grid;gap:8px;color:#d6dce6}
+.inc li{padding-left:24px;position:relative}
+.inc li::before{content:"";position:absolute;left:2px;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.box .btn{width:100%}
+.guar{display:flex;gap:14px;align-items:center;text-align:left;margin-top:22px;padding-top:20px;border-top:1px solid #23406b;font-size:15px;color:#c3ccd8}
+.guar svg{flex:none;width:46px;height:46px}
+
+details{border-top:1px solid var(--line);padding:16px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:28px}
+summary::after{content:"+";font-weight:500;font-size:22px;line-height:1;color:var(--mute)}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);margin:10px 0 0}
+
+footer{background:var(--graf);color:#a9b1bd;font-size:14px;text-align:center;padding:32px 18px}
+footer b{color:#fff;letter-spacing:.08em}
+.sticky{display:none}
+
+@media(max-width:760px){
+ .hero .wrap,.split{grid-template-columns:minmax(0,1fr)}
+ .cover{max-width:250px;order:-1;margin-bottom:6px}
+ .seal{width:88px;height:88px;right:-12px}.seal b{font-size:18px}
+ .btn{width:100%}
+ .plan{grid-template-columns:minmax(0,1fr);gap:22px}
+ .plan::before{left:27px;right:auto;top:0;bottom:0;width:3px;height:auto;background:linear-gradient(180deg,var(--gold),#8fa3c2)}
+ .step{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding:0}
+ .dot{margin:0}
+ .sticky{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(11,31,59,.96);z-index:5;transform:translateY(110%);transition:transform .25s}
+ .sticky.on{transform:none}
+ footer{padding-bottom:96px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.cover{transform:none}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap">
+  <div>
+   <div class="brand">AXIS · Apostila Digital</div>
+   <h1>Você negocia o dia inteiro. A questão é se está ganhando ou só cedendo.</h1>
+   <p class="lede">Prazo, orçamento, prioridade, aumento, condição com cliente ou fornecedor: tudo isso é negociação. Esta apostila mostra como se preparar, ouvir o outro lado, defender o que é seu e fechar acordos claros, sem virar briga e sem sair no prejuízo.</p>
+   <a class="btn buy" href="https://pay.hotmart.com/M108632932H?bid=1796127286038">Quero a apostila por R$&nbsp;27,90</a>
+   <p class="trust">Acesso imediato · Pix, cartão ou boleto · Pagamento seguro pela Hotmart</p>
+  </div>
+  <div class="cover" role="img" aria-label="Capa da Apostila Digital A Arte de Conversar e Negociar">
+   <span class="tag">APOSTILA DIGITAL</span>
+   <span class="t">A Arte de Conversar e Negociar</span>
+   <span class="s">Diálogos produtivos, interesses defendidos e bons acordos</span>
+   <span class="rule"></span>
+   <span class="ax">AXIS<small>Educação e Desenvolvimento</small></span>
+   <div class="seal"><small>por</small><b>R$ 27,90</b></div>
+  </div>
+ </div>
+</header>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Alguma dessas já aconteceu com você?</h2>
+  <div class="scenes">
+   <div class="scene">Aceitou um prazo impossível porque não soube dizer não na hora.</div>
+   <div class="scene">Saiu da reunião com a sensação de que cedeu mais do que devia.</div>
+   <div class="scene">Tinha razão, mas não conseguiu argumentar e a conversa virou opinião contra opinião.</div>
+   <div class="scene">O cliente pediu desconto e você deu antes mesmo de ele insistir.</div>
+   <div class="scene">Ficou sem saber o que responder quando a outra parte disse "não dá".</div>
+   <div class="scene">Fechou um acordo de boca e, um mês depois, cada um lembrava de uma coisa.</div>
+  </div>
+  <p class="punch">Negociar não é talento de quem nasceu falando bem. É preparo, escuta e método, e isso se aprende.</p>
+ </div>
+</section>
+
+<section class="band" style="background:var(--soft)">
+ <div class="wrap">
+  <h2>O que você vai aprender</h2>
+  <ul class="learn">
+   <li>A diferença entre conversar, persuadir, convencer e negociar</li>
+   <li>Como se preparar para conversas importantes</li>
+   <li>Como identificar posições, interesses e necessidades</li>
+   <li>Escuta ativa e perguntas que revelam o outro lado</li>
+   <li>Argumentar com fatos, critérios e evidências</li>
+   <li>Montar propostas, contrapropostas e concessões</li>
+   <li>Lidar com objeções, impasses e conversas difíceis</li>
+   <li>Reconhecer limites e diferenças de poder</li>
+   <li>Recusar propostas e saber quando não negociar</li>
+   <li>Fechar acordos e acompanhar compromissos</li>
+  </ul>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Do preparo ao acordo fechado</h2>
+  <p style="color:var(--mute);max-width:40em">A apostila segue o caminho real de uma negociação, para você usar como roteiro na próxima conversa importante.</p>
+  <div class="plan">
+   <div class="step"><div class="dot">1</div><div><h3>Preparar</h3><p>Saber o que você quer, até onde pode ir e o que o outro lado precisa.</p></div></div>
+   <div class="step"><div class="dot">2</div><div><h3>Ouvir</h3><p>Fazer as perguntas certas e separar a posição do interesse real.</p></div></div>
+   <div class="step"><div class="dot">3</div><div><h3>Propor</h3><p>Argumentar com critério, contrapropor e ceder só em troca de algo.</p></div></div>
+   <div class="step"><div class="dot">4</div><div><h3>Fechar</h3><p>Registrar o acordo com clareza e acompanhar o que foi combinado.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="background:var(--soft)">
+ <div class="wrap">
+  <h2>O que está incluído</h2>
+  <div class="inside">
+   <div class="card"><b>4</b><span>estudos de caso completos</span></div>
+   <div class="card"><b>12</b><span>questões na avaliação final</span></div>
+   <div class="card"><b>2</b><span>cenários de aplicação com critérios de avaliação</span></div>
+   <div class="card"><b>Diálogos</b><span>demonstrativos com situações profissionais reais</span></div>
+   <div class="card"><b>Exercícios</b><span>práticos, com orientações e respostas comentadas</span></div>
+   <div class="card"><b>Modelos</b><span>e ferramentas para usar em negociações reais, mais autoavaliação e plano de melhoria</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="band dark">
+ <div class="wrap split">
+  <div class="who">
+   <h2 style="color:#fff">Para quem é</h2>
+   <ul>
+    <li>Quem precisa negociar prazos, prioridades e responsabilidades no trabalho.</li>
+    <li>Quem conversa com clientes, fornecedores, colegas ou superiores e quer acordos mais claros.</li>
+    <li>O Gestor que precisa alinhar expectativas e administrar divergências na equipe.</li>
+    <li>Profissionais comerciais e empreendedores que negociam condições todos os dias.</li>
+   </ul>
+  </div>
+  <div class="who not">
+   <h2 style="color:#fff">Para quem não é</h2>
+   <ul>
+    <li class="mute">Quem procura truque para manipular o outro lado.</li>
+    <li class="mute">Quem acha que negociar é ganhar a discussão a qualquer custo.</li>
+    <li class="mute">Quem não pretende se preparar antes de uma conversa importante.</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap split">
+  <div><h2>Quem está por trás</h2></div>
+  <div>
+   <p>A AXIS — Educação e Desenvolvimento produz conhecimento aplicado ao desenvolvimento profissional e às relações humanas no trabalho, com base na experiência de consultoria em Gestão de Pessoas e Relações de Trabalho, em Campinas (SP).</p>
+   <p>A apostila trata negociação como ela é no dia a dia: conversas entre pessoas que vão continuar trabalhando juntas. Por isso o foco é chegar a acordos de forma ética e estratégica, não vencer a qualquer preço.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band offer" id="oferta">
+ <div class="box">
+  <h2>A Arte de Conversar e Negociar</h2>
+  <p style="color:#c3ccd8;margin:0">Diálogos Produtivos, Interesses Defendidos e Bons Acordos · Apostila Digital AXIS</p>
+  <div class="price"><small>R$</small>27,90</div>
+  <ul class="inc">
+   <li>Apostila digital completa em PDF, organizada em módulos</li>
+   <li>Estudos de caso, exercícios comentados, modelos e ferramentas</li>
+   <li>Acesso imediato, enviado pela plataforma após o pagamento</li>
+  </ul>
+  <a class="btn buy" href="https://pay.hotmart.com/M108632932H?bid=1796127286038">Quero a apostila por R$&nbsp;27,90</a>
+  <div class="guar">
+   <svg viewBox="0 0 46 46" aria-hidden="true"><path d="M23 3l17 6v12c0 11-7.5 18.5-17 22C13.5 39.5 6 32 6 21V9z" fill="#D4AF37"/><path d="M15 23l6 6 11-12" fill="none" stroke="#0B1F3B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   <span><b style="color:#fff">Garantia de 7 dias.</b> Se não fizer sentido para você, peça o reembolso pela plataforma dentro do prazo.</span>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap" style="max-width:760px">
+  <h2>Dúvidas frequentes</h2>
+  <details><summary>Como recebo a apostila?</summary><p>Logo após a confirmação do pagamento, o acesso é enviado para o e-mail informado na compra.</p></details>
+  <details><summary>É um curso em vídeo?</summary><p>Não. É uma Apostila Digital em PDF, para estudar no seu ritmo e consultar antes de uma conversa importante.</p></details>
+  <details><summary>Serve para quem não trabalha com vendas?</summary><p>Sim. A apostila é para qualquer profissional que negocia prazos, responsabilidades, condições ou divergências, dentro ou fora da área comercial.</p></details>
+  <details><summary>Quais formas de pagamento?</summary><p>Pix, cartão de crédito e boleto, pelo checkout seguro da Hotmart.</p></details>
+  <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. É só pedir o reembolso pela própria plataforma.</p></details>
+ </div>
+</section>
+
+<footer>
+ <b>AXIS</b> · Educação e Desenvolvimento<br>
+ Conhecimento aplicado ao desenvolvimento profissional e às relações humanas no trabalho · Campinas – SP<br>
+ comercial@axiscorporate.com.br
+</footer>
+
+<div class="sticky" id="sticky"><a class="btn buy" href="https://pay.hotmart.com/M108632932H?bid=1796127286038">Quero a apostila · R$&nbsp;27,90</a></div>
+
+<script>
+{
+ const hero=document.querySelector('.hero'),offer=document.getElementById('oferta'),st=document.getElementById('sticky');
+ let heroOut=false,offerIn=false;
+ const upd=()=>st.classList.toggle('on',heroOut&&!offerIn);
+ const io=new IntersectionObserver(es=>{for(const e of es){if(e.target===hero)heroOut=!e.isIntersecting;else offerIn=e.isIntersecting}upd()},{threshold:0});
+ io.observe(hero);io.observe(offer);
+}
+</script>
+</body>
+</html>
+
